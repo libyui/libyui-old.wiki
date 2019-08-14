@@ -13,7 +13,7 @@ First of all, the repositories to update are the following:
 For every one of these repositories there is already a couple of jenkins projects to auto-submit the packages. For example, for *libyui* there are:
 
 * [libyui-master](https://ci.suse.de/view/libyui/job/libyui-master/): which submits *master* branch to the latest SLE project in IBS.
-* [libyui-sle12sp4](https://ci.suse.de/view/libyui/job/libyui-sle12sp5/): which submits *SLE-12-SP5* branch to the SLE-12-SP5 IBS project.
+* [libyui-sle12sp5](https://ci.suse.de/view/libyui/job/libyui-sle12sp5/): which submits *SLE-12-SP5* branch to the SLE-12-SP5 IBS project.
 
 Actually, there are more *libyui* related packages, but those packages do not need to be branched:
 
