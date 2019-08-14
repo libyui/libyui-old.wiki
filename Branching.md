@@ -75,7 +75,7 @@ Now we have all the pieces to submit our packages to the IBS project. We only ha
 In case we are branching because a new service pack, the easiest way is to reuse the jenkins project we already have to submit the previous service pack. For example, we can take the project *libyui-sle12sp4* and do the following:
 
 * Rename the project according to the new service pack: *libyui-sle12sp5*
-* Configure the project to listen to *SLE-15-SP5* branch instead the current *SLE-15-SP4* branch.
+* Configure the project to listen to *SLE-12-SP5* branch instead the current *SLE-12-SP4* branch.
 
 By reusing the previous jenkins project we are doing both: stopping automatic submittions for the previous service pack, and starting to submit the new one.
 
