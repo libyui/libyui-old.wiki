@@ -25,3 +25,10 @@ jenkins-jobs --conf jenkins/ci.suse.de.ini update jenkins/ci.suse.de/ '*-tags-*'
 ```
 
 Note that write permissions are needed to push the tags to the GitHub repositories. But in this case, to configure special credentials is not needed to gain write permissions. The reason is that [ssh keys](https://gitlab.suse.de/yast/infra/tree/master/srv/salt/yast-jenkins/files) of [yast-i18n](https://github.com/orgs/libyui/people/yast-i18n) GitHub user are deployed to all Jenkins nodes. And that GitHub user belongs to the [libyui collaborators](https://github.com/orgs/libyui/people).
+
+Only version changes in *master* branches are automatically tagged. The tag needs to be generated manually when version is bumped for another branch:
+
+```
+rake version:tag
+git push --tags
+```
