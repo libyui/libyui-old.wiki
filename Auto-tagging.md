@@ -24,4 +24,4 @@ To deploy the auto-tagging Jenkins projects we have to run the following at the 
 jenkins-jobs --conf jenkins/ci.suse.de.ini update jenkins/ci.suse.de/ '*-tags-*'
 ```
 
-Note that write permissions are needed to push the tags to the GitHub repositories. But in this case, it is not needed to indicate special credentials to gain write permissions. The reason is that [ssh keys](https://gitlab.suse.de/yast/infra/tree/master/srv/salt/yast-jenkins/files) of [yast-i18n](https://github.com/orgs/libyui/people/yast-i18n) GitHub user are deployed to all Jenkins nodes. And that GitHub user belongs to the [libyui collaborators](https://github.com/orgs/libyui/people).
+Note that write permissions are needed to push the tags to the GitHub repositories. But in this case, to configure special credentials is not needed to gain write permissions. The reason is that [ssh keys](https://gitlab.suse.de/yast/infra/tree/master/srv/salt/yast-jenkins/files) of [yast-i18n](https://github.com/orgs/libyui/people/yast-i18n) GitHub user are deployed to all Jenkins nodes. And that GitHub user belongs to the [libyui collaborators](https://github.com/orgs/libyui/people).
